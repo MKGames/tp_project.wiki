@@ -1,0 +1,1 @@
+Three tiers of subscriptions are available to user. Each allows different level of access to files. To get a subscription you need to answer a complex mathematical task. For now, the tiers are granted indefinitely.
