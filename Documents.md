@@ -1,0 +1,1 @@
+The platform allows for the upload of documents, available to subscribers if differing tears. Each document has a description, an image, a name and an id. Each document can be accessed trough /documents/:id 
