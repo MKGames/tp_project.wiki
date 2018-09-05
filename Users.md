@@ -1,0 +1,1 @@
+Users are allowed to register freely. After completing the form, an email is sent to the given email address to confirm it’s real.
